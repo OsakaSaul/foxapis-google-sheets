@@ -23,7 +23,7 @@ If a cell shows a permission error, run any function once from the Apps Script e
 - Google's rules for custom functions apply (https://developers.google.com/apps-script/guides/sheets/functions): a custom function must finish within 30 seconds, and it may use URL Fetch, Properties and Cache among the supported services.
 - Answers are cached for six hours, so a sheet that recalculates does not repeat a paid call. Dragging a function down a long column makes one call per row: try a few rows first.
 - Do not share a sheet with the script property set to a key you cannot afford to lose; set a monthly credit limit for the key on your FoxAPIs account page first.
-- Not tested inside a live Google Sheet by the author at the time of writing: report problems as an issue.
+- The functions were tested against stand-ins for the Apps Script services, not inside a live Google Sheet: report problems as an issue.
 
 ## Licence
 
