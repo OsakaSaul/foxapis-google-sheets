@@ -1,6 +1,6 @@
 # FoxAPIs for Google Sheets
 
-Three custom functions for Google Sheets that call [FoxAPIs](https://foxapis.com/docs):
+Three custom functions for Google Sheets that call [FoxAPIs](https://foxapis.com/docs?ref=gh-sheets):
 
 | Function | What it returns |
 |---|---|
@@ -8,7 +8,7 @@ Three custom functions for Google Sheets that call [FoxAPIs](https://foxapis.com
 | `=FOXAPIS_FORMD("CA", 10)` | recent private fundraising filings (SEC Form D) in a state, as a table |
 | `=FOXAPIS_LAYOFFS("Acme", 10)` | layoff notices that name a company, as a table |
 
-A call that finds nothing is not charged. Prices are in credits, listed on https://foxapis.com/pricing. Get a free key at https://foxapis.com/trial (it starts with `fxp_`).
+A call that finds nothing is not charged. Prices are in credits, listed on https://foxapis.com/pricing?ref=gh-sheets. Get a free key at https://foxapis.com/trial?ref=gh-sheets (it starts with `fxp_`).
 
 ## Set up (about two minutes)
 
